@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Trabajo Práctica de Páginas Web</title>
+    <style>
+        body {
+            font-family: monospace;
+            background-color: #f4f4f4;
+            padding: 20px;
+        }
+        .codigo {
+            padding: 10px;
+            margin: 20px 0;
+            border-radius: 5px;
+            white-space: pre-wrap; 
+            color: white;
+        }
+        #ej1 { background-color: #0c6a96; }   
+        #ej2 { background-color: #190841; }  
+        #ej3 { background-color: #063c7a; }   
+        #ej4 { background-color: #5b0892; }   
+        #ej5 { background-color: #7c0676; } 
+        #ej6 { background-color: #a80d6d; }   
+    </style>
+</head>
+<body>
+    <h1>Trabajo Práctica de Páginas Web</h1>
+    <h2>Elaborado por Milagros Vega</h2>
+    <div id="ej1" class="codigo">
+Ejercicio 1
+/script
+    function alternarLuz() {
+        let caja = document.getElementById("caja");
+        if (caja.style.background == "gray") {
+            caja.style.background = "yellow";
+        } else {
+            caja.style.background = "gray";
+        }
+    }
+/script
+    </div>
+    <div id="ej2" class="codigo">
+Ejercicio 2
+/script
+    let numero = 0;
+    function incrementar() {
+        numero++;
+        document.getElementById("contador").innerHTML = numero;
+    }
+/script/
+    </div>
+    <div id="ej3" class="codigo">
+Ejercicio 3
+/script/
+    function mostrarMensaje() {
+        alert("Hola, este es un mensaje de prueba");
+    }
+/script
+    </div>
+    <div id="ej4" class="codigo">
+Ejercicio 4
+/script
+    function cambiarTexto() {
+        document.getElementById("texto").innerHTML = "Texto cambiado!";
+    }
+/script
+    </div>
+    <div id="ej5" class="codigo">
+Ejercicio 5
+/script
+    function sumar() {
+        let a = 5, b = 3;
+        let resultado = a + b;
+        console.log("La suma es: " + resultado);
+    }
+/script&
+    </div>
+    <div id="ej6" class="codigo">
+Ejercicio 6
+/script
+    function cambiarColor() {
+        document.body.style.backgroundColor = "lightblue";
+    }
+/script
+    </div>
+</body>
+</html>
